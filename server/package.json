@@ -1,0 +1,30 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "test": "node --env-file=.env.test --experimental-vm-modules node_modules/jest/bin/jest.js --detectOpenHandles --forceExit --verbose"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "@google/genai": "^3.7.0",
+    "@mongoloquent/core": "^4.0.2",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "graphql": "^16.15.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^6.22.0",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^10.6.4"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
